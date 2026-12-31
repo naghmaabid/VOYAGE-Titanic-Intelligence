@@ -111,10 +111,6 @@ The application is deployed using Streamlit Community Cloud.
 
 **GitHub Repository:** https://github.com/naghmaabid/VOYAGE-Titanic-Intelligence.git
 
-## Project Screenshots
-
-Screenshots of the application can be added here to demonstrate its interface and functionality.
-
 ## Project Objectives
 
 - Understand and explore a real-world dataset.
