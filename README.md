@@ -82,7 +82,7 @@ Titanic_Project/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/VOYAGE-Titanic-Intelligence.git
+git clone https://github.com/naghmaabid/VOYAGE-Titanic-Intelligence.git
 ```
 
 2. Open the project directory:
